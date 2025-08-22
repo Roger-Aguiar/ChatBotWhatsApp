@@ -1,0 +1,14 @@
+{
+  "version": 2,
+  "dgSpecHash": "SoYWFEPgndY=",
+  "success": true,
+  "projectFilePath": "C:\\dev2\\WhatsAppChatBot\\WhatsAppChatBot.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\roger\\.nuget\\packages\\microsoft.aspnetcore.jsonpatch\\9.0.8\\microsoft.aspnetcore.jsonpatch.9.0.8.nupkg.sha512",
+    "C:\\Users\\roger\\.nuget\\packages\\microsoft.aspnetcore.mvc.newtonsoftjson\\9.0.8\\microsoft.aspnetcore.mvc.newtonsoftjson.9.0.8.nupkg.sha512",
+    "C:\\Users\\roger\\.nuget\\packages\\microsoft.csharp\\4.7.0\\microsoft.csharp.4.7.0.nupkg.sha512",
+    "C:\\Users\\roger\\.nuget\\packages\\newtonsoft.json\\13.0.3\\newtonsoft.json.13.0.3.nupkg.sha512",
+    "C:\\Users\\roger\\.nuget\\packages\\newtonsoft.json.bson\\1.0.2\\newtonsoft.json.bson.1.0.2.nupkg.sha512"
+  ],
+  "logs": []
+}
