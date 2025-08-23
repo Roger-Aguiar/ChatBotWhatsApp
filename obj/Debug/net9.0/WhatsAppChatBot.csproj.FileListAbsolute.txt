@@ -31,3 +31,4 @@ C:\dev2\WhatsAppChatBot\obj\Debug\net9.0\refint\WhatsAppChatBot.dll
 C:\dev2\WhatsAppChatBot\obj\Debug\net9.0\WhatsAppChatBot.pdb
 C:\dev2\WhatsAppChatBot\obj\Debug\net9.0\WhatsAppChatBot.genruntimeconfig.cache
 C:\dev2\WhatsAppChatBot\obj\Debug\net9.0\ref\WhatsAppChatBot.dll
+C:\dev2\WhatsAppChatBot\obj\Debug\net9.0\WhatsAppChatBot.sourcelink.json

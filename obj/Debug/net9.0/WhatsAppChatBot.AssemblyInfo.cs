@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("WhatsAppChatBot")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+eb69da2de7d265d251d2c6e7d7567dc45d8372e2")]
 [assembly: System.Reflection.AssemblyProductAttribute("WhatsAppChatBot")]
 [assembly: System.Reflection.AssemblyTitleAttribute("WhatsAppChatBot")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
